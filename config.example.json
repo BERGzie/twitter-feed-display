@@ -1,0 +1,22 @@
+{
+  "twitterHandles": [
+    "elonmusk",
+    "verge",
+    "techcrunch",
+    "wired"
+  ],
+  "displaySettings": {
+    "tweetDuration": 10000,
+    "transitionDuration": 500,
+    "fontSize": "large",
+    "theme": "dark"
+  },
+  "refreshInterval": {
+    "hours": 1,
+    "minutes": 0
+  },
+  "monitor": {
+    "useSecondary": true,
+    "monitorIndex": 1
+  }
+}

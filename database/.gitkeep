@@ -1,0 +1,2 @@
+# This file ensures the database directory is tracked by Git
+# Database files (*.db, *.sqlite) are ignored but directory structure is preserved
